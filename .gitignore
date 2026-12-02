@@ -4,11 +4,8 @@ auth.json
 credentials.json
 __pycache__/
 *.pyc
-door.token
-alfred.token
+*.token
 allow
 owner
-door-model
 caller
-bus.json
 endpoints.json
